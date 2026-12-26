@@ -1,0 +1,29 @@
+{
+  "result": "proved",
+  "first_verified_at": "2026-12-24T20:26:24+00:00",
+  "local_reverification_at": "2026-12-26T14:14:35+00:00",
+  "local_reverification_method": "Lean compilation and audit of 109 modules from a byte-identical reconstruction",
+  "source_sha256": "633acbc6e38716dafc4a6caa8106205a98d737a56dcc412d809d35f1c02afc1d",
+  "declarations": [
+    {
+      "file": "Research/Claim/Main.lean",
+      "name": "CFM.Ten.caseA",
+      "statement": "CFM.Ten.caseA : ∃ q,\n  CFM.Ten.InBox q ∧\n    CFM.Ten.TightBox q ∧\n      CFM.Ten.IsZero q ∧\n        (∀ (r : CFM.Ten.Point), CFM.Ten.InBox r ∧ CFM.Ten.IsZero r → r = q) ∧\n          (∀ (x : ℝ), |CFM.Ten.waveOf q.c q.s x| ≤ q.m) ∧\n            CFM.Ten.optimalPeak = q.m / √20 ∧\n              CFM.Ten.optimalCrestFactor = 2 * (q.m / √20) ∧\n                (∃ φ, CFM.Ten.peak φ = q.m / √20) ∧\n                  ∀ (φ : Fin 10 → ℝ),\n                    (∃ t ∈ Set.Icc 0 1, |CFM.Ten.unitWave φ t| = CFM.Ten.peak φ) ∧\n                      q.m / √20 ≤ CFM.Ten.peak φ ∧\n                        (CFM.Ten.peak φ = q.m / √20 ↔ CFM.Ten.Orbit q (CFM.Ten.rel φ)) ∧\n                          CFM.Ten.rms φ = 1 / 2 ∧ CFM.Ten.crestFactor φ = 2 * CFM.Ten.peak φ",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "file": "Research/Claim/Main.lean",
+      "name": "CFM.Ten.optimal_decimals",
+      "statement": "CFM.Ten.optimal_decimals : (0.6937127575 < CFM.Ten.optimalPeak ∧ CFM.Ten.optimalPeak < 0.6937127577) ∧\n  1.3874255150 < CFM.Ten.optimalCrestFactor ∧ CFM.Ten.optimalCrestFactor < 1.3874255154",
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

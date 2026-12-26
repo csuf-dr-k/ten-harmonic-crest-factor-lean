@@ -1,0 +1,27 @@
+{
+  "schema": "lean-replication/verify-targets-v1",
+  "targets": [
+    {
+      "file": "Research/Claim/Main.lean",
+      "declarations": [
+        {
+          "name": "CFM.Ten.caseA",
+          "required_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        {
+          "name": "CFM.Ten.optimal_decimals",
+          "required_axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    }
+  ],
+  "lean_libs": []
+}
